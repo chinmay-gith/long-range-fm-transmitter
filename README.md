@@ -1,6 +1,10 @@
+
+
+https://github.com/user-attachments/assets/409796dc-c789-46e4-a76d-056f7b96f6b5
+
 # 📡 Long-Range FM Transmitter — 3-Stage Discrete RF Design
 
-A discrete, all-transistor VHF FM transmitter built from the ground up — audio preamp, Colpitts LC oscillator/modulator, and a Class-C RF power amplifier feeding a matched Yagi antenna. Designed, simulated in LTspice, hand-built, tuned, and field-range tested.
+A discrete, all-transistor VHF FM transmitter built from the ground up — audio preamp, Colpitts LC oscillator/modulator, and a Class-C RF power amplifier feeding a matched Yagi antenna. Designed, hand-built, tuned, and field-range tested.
 
 ![Language](https://img.shields.io/badge/domain-RF%2FAnalog-blue)
 ![Stages](https://img.shields.io/badge/topology-3--stage%20discrete-orange)
