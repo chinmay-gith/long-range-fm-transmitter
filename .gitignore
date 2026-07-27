@@ -1,0 +1,21 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+
+# LTspice
+*.raw
+*.op.raw
+*.log
+*.bak~
+
+# Archives
+*.zip
+
+# Misc
+*.tmp
