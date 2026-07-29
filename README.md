@@ -44,7 +44,7 @@ Most hobbyist FM transmitter builds are single-transistor oscillators with no is
 
 ## Schematic
 
-Full hand-annotated schematic with measured/selected component values:
+Schematic with measured/selected component values:
 
 ![Circuit schematic](schematic.jpg)
 
